@@ -1,0 +1,24 @@
+# Environments
+venv/
+webapp_flask/venv/
+webapp_flask/venv39/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Large Model / Artifact Files
+webapp_flask/artifacts/
+webapp_flask/artifacts_phase3/
+*.model
+*.npy
+*.pkl
+
+# Logs
+*.log
+
+# IDEs
+.vscode/
+.idea/
